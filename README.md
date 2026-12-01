@@ -307,6 +307,12 @@ The project uses environment variables to manage database connections, authentic
 
 [Watch Project Demo](https://youtu.be/HQGo0-vI-bU?si=P82qFs7SiyJBS1tQ)
 
+
+## 🔐 Demo Account
+
+Email: demo@spendwise.app
+Password: Demo@1234
+
 ## 👨‍💻 Author
 
 **Muhammad Yahya**
@@ -314,12 +320,6 @@ The project uses environment variables to manage database connections, authentic
 MERN Stack Developer
 
 - GitHub: [yahyadeveloper261](https://github.com/yahyadeveloper261)
-
-- For Demo Use
-
- email:Demo@gmail.com
-password:Demo@12345
-- 
 
 ## 📄 License
 
