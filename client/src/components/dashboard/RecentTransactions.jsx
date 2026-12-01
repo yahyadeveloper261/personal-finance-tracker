@@ -100,7 +100,7 @@ handleExportCSV,
         </div>
 
         {/* Filters */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-4">
           {/* Type */}
           <div className="space-y-2">
             <label className="text-xs font-semibold text-slate-500">
@@ -175,6 +175,46 @@ handleExportCSV,
               </select>
             </div>
           </div>
+
+          {/* Month Filter */}
+<div className="space-y-2">
+  <label className="text-xs font-semibold text-slate-500">
+    Select Month
+  </label>
+
+  <div className="relative">
+    <CalendarDays
+      size={17}
+      className="absolute left-3.5 top-1/2 -translate-y-1/2 text-emerald-600 pointer-events-none"
+    />
+
+    <input
+      type="month"
+      value={
+        startDate && endDate && startDate.slice(0, 7) === endDate.slice(0, 7)
+          ? startDate.slice(0, 7)
+          : ""
+      }
+      onChange={(e) => {
+        const month = e.target.value;
+
+        if (!month) {
+          setStartDate("");
+          setEndDate("");
+          return;
+        }
+
+        const [year, monthNumber] = month.split("-").map(Number);
+
+        const lastDay = new Date(year, monthNumber, 0).getDate();
+
+        setStartDate(`${month}-01`);
+        setEndDate(`${month}-${String(lastDay).padStart(2, "0")}`);
+      }}
+      className="w-full pl-10 pr-3 py-3.5 bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-700 outline-none focus:bg-white focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50 transition-all cursor-pointer"
+    />
+  </div>
+</div>
 
           {/* Start Date */}
           <div className="space-y-2">

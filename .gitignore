@@ -55,6 +55,8 @@ jspm_packages/
 # Snowpack dependency directory
 web_modules/
 
+# VS Code settings
+.vscode/
 # TypeScript cache
 *.tsbuildinfo
 
