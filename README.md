@@ -310,8 +310,8 @@ The project uses environment variables to manage database connections, authentic
 
 ## 🔐 Demo Account
 
-Email: demo@spendwise.app
-Password: Demo@1234
+Email: demo@gmail.com
+Password: Demo@12345
 
 ## 👨‍💻 Author
 
